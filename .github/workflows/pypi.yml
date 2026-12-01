@@ -127,7 +127,7 @@ jobs:
     - uses: pypa/gh-action-pypi-publish@v1.14.3
 
     - name: Add PyPI link to GitHub release
-      uses: actions/github-script@v8
+      uses: actions/github-script@v9
       with:
         script: |
           const fs = require('node:fs');
